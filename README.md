@@ -1,4 +1,4 @@
-# aavso-starlist-schema
+# aavso-starlist-schema -- archived: See https://github.com/AAVSO/public-utils instead
 
 JSON-schema definition and generators for AAVSO smart-telescope starlists.
 
